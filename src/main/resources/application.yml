@@ -1,0 +1,18 @@
+spring:
+  datasource:
+     url: jdbc:postgresql://localhost:5432/safaricom_c2b
+     username: ${DATABASE_USERNAME:c2b_user}
+     password: ${DATABASE_PASSWORD:new_secure_password}
+  jpa:
+    hibernate:
+      ddl-auto: update
+      show-sql: true
+      properties:
+        hibernate:
+          format_sql: true
+  redis:
+    host: ${SPRING_REDIS_HOST:localhost}
+    port: ${SPRING_REDIS_PORT:6379}
+
+server:
+  port: 8084
